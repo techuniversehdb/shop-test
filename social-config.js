@@ -1,0 +1,1 @@
+const SOCIAL_API_URL = "/shop-test/social.json";
